@@ -1,5 +1,8 @@
 package org.example.cli;
 
+import org.example.algos.SelectionSort;
+import org.example.metrics.PerformanceTracker;
+
 import java.util.*;
 
 /**
